@@ -1,0 +1,62 @@
+U = [0, 1, 2, 3, 4, 5]
+u0 = 0
+terminal_obs: {'2C', '1C', '0C'}
+----------------
+delta_u[(0, '3B')]=1
+delta_u[(1, '2')]=2
+delta_u[(1, '2kc')]=2
+delta_u[(1, '2ck')]=2
+delta_u[(1, '2k')]=2
+delta_u[(1, '2c')]=2
+delta_u[(2, '2K')]=3
+delta_u[(2, '2cK')]=3
+delta_u[(2, '2Kc')]=3
+delta_u[(2, '1K')]=3
+delta_u[(2, '1cK')]=3
+delta_u[(2, '1Kc')]=3
+delta_u[(2, '0K')]=3
+delta_u[(2, '0cK')]=3
+delta_u[(2, '0Kc')]=3
+delta_u[(3, '1')]=4
+delta_u[(3, '1kc')]=4
+delta_u[(3, '1ck')]=4
+delta_u[(3, '1k')]=4
+delta_u[(3, '1c')]=4
+delta_u[(4, '1C')]=5
+delta_u[(4, '0C')]=5
+delta_u[(4, '2C')]=5
+----------------
+----------------
+state_r[0]
+state_r[1]
+	2 -> 0.900000
+	2c -> 0.900000
+	2k -> 0.900000
+	2ck -> 0.900000
+	2kc -> 0.900000
+state_r[2]
+state_r[3]
+	1 -> 0.900000
+	1c -> 0.900000
+	1k -> 0.900000
+	1ck -> 0.900000
+	1kc -> 0.900000
+state_r[4]
+	0C -> 10.000000
+	1C -> 10.000000
+	2C -> 10.000000
+state_r[5]
+state_r[6]
+state_r[7]
+state_r[8]
+state_r[9]
+state_r[10]
+state_r[11]
+state_r[12]
+state_r[13]
+state_r[14]
+state_r[15]
+state_r[16]
+state_r[17]
+state_r[18]
+state_r[19]
