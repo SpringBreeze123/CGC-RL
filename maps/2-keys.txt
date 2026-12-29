@@ -1,0 +1,27 @@
+               XXXXX
+               XICIX                    
+               XH HX                   
+               XXGXX                       
+               X   X                    
+               XXFXX                      
+               X   X                        
+               XX XX                               
+                X X                            
+                X X                              
+                X X                          
+                X X   XXXXXXX                    
+XXXXXXXX        X X   XA    X             
+XIHX X XXXXXXXXXX XXXXX     X              
+XC G F                    E X    
+XIHX X XXXXXXXXXX XXXXX     X                             
+XXXXXXXX        X X   X     X     
+                X X   XXXXXXX      
+               XX XX                       
+               X   X                          
+               XXFXX                        
+               X   X                          
+               XXGXX                           
+               XH HX                         
+               XICIX 
+               XXXXX 
+Rooms: [[(0,15),(7,19)],[(18,15),(25,19)],[(12,0),(16,7)],[(11,22),(17,28)],[(8,8),(17, 21)]]
